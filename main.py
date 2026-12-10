@@ -4,8 +4,8 @@ import os
 import sys
 
 LINE = (
-    "SOL tags $63.40 on Friday 11 Dec as perp shorts stacked under $62 since "
-    "the $60 retest get force-bought in a liquidation squeeze; wrong below $59.50."
+    "SOL closes Friday 11 Dec at $63.40 as perp shorts opened on the $60 retest "
+    "get liquidated through $62 and force-bought higher; wrong below $59.50."
 )
 
 
